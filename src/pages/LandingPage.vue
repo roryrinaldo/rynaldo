@@ -5,9 +5,7 @@
         <div class="hero-copy">
           <p class="eyebrow">Technology Architect & Full-Stack Engineer</p>
           <h1>Rory Rinaldo</h1>
-          <p class="hero-description">
-            Designing and building scalable digital systems across web platforms, AI applications, and data-driven solutions.
-          </p>
+          <p class="hero-description">Designing and building scalable digital systems across web platforms, AI applications, and data-driven solutions.</p>
 
           <div class="hero-actions">
             <v-btn class="primary-action" prepend-icon="mdi-briefcase-outline" @click="scrollTo('project')">View Projects</v-btn>
@@ -90,9 +88,7 @@
           <p class="eyebrow">Projects</p>
           <h2>Selected Projects</h2>
         </div>
-        <p class="project-head-desc">
-          A focused collection of independent and public projects across full-stack e-commerce, AI deployment, and analytics dashboards.
-        </p>
+        <p class="project-head-desc">A focused collection of independent and public projects across full-stack e-commerce, AI deployment, and analytics dashboards.</p>
         <v-btn class="project-section-action" prepend-icon="mdi-view-grid-outline" to="/projects">View All Projects</v-btn>
       </div>
 
@@ -232,16 +228,18 @@ export default {
         },
         {
           title: 'Mobile',
-          technologies: ['Kotlin', 'Java', 'SwiftUI', 'Firebase'],
+          technologies: ['Kotlin', 'Java', 'SwiftUI'],
         },
         {
-          title: 'AI & Data',
-          large: true,
-          technologies: ['PyTorch', 'OpenCV', 'Core ML', 'MySQL', 'Firestore', 'MongoDB'],
+          title: 'AI & Computer Vision',
+          technologies: ['PyTorch', 'OpenCV', 'Core ML', 'YOLO', 'EfficientNet'],
+        },
+        {
+          title: 'Database & Cloud',
+          technologies: ['MySQL', 'SQLite', 'Firestore', 'MongoDB', 'Firebase'],
         },
         {
           title: 'Architecture & Workflow',
-          large: true,
           technologies: ['System Design', 'Database Design', 'API Integration', 'Dashboard Architecture', 'Docker', 'Git', 'Linux', 'Figma', 'Miro'],
         },
       ],

@@ -34,8 +34,8 @@ export default {
       drawer: false,
       menuItems: [
         { label: 'About', target: 'about' },
-        { label: 'Skills', target: 'skill' },
         { label: 'Projects', target: 'project' },
+        { label: 'Skills', target: 'skill' },
         { label: 'Contact', target: 'contact' },
       ],
     };
