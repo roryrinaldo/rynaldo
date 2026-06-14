@@ -529,7 +529,7 @@ section[id] {
 }
 
 #project.section-block {
-  padding: 0;
+  padding: 96px 0;
 }
 
 .project-scroll-section {
@@ -541,7 +541,7 @@ section[id] {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: calc(100vh - 72px);
+  min-height: calc(100vh - 168px);
   padding-bottom: 54px;
   padding-top: 54px;
   position: sticky;
@@ -1204,11 +1204,16 @@ section[id] {
   .project-showcase {
     gap: 22px;
     grid-template-columns: 1fr;
+    justify-items: center;
     overflow: hidden;
+    padding: 0;
+    width: 100%;
   }
 
   .project-scroll-section {
     min-height: auto;
+    padding-bottom: 72px !important;
+    padding-top: 72px !important;
   }
 
   .project-sticky {
@@ -1221,7 +1226,9 @@ section[id] {
   .project-parallelogram,
   .project-parallelogram.from-left,
   .project-parallelogram.from-right {
+    max-width: 430px;
     transform: translateY(28px);
+    width: calc(100vw - 24px);
   }
 
   .project-parallelogram.is-visible {
@@ -1243,7 +1250,7 @@ section[id] {
     grid-template-rows: auto;
     height: auto;
     min-height: 0;
-    padding: 22px;
+    padding: 22px 20px;
   }
 
   .project-card-inner::before {
