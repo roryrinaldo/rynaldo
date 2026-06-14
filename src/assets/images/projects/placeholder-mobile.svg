@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Mobile app placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#090f1c"/>
+      <stop offset="0.55" stop-color="#10131f"/>
+      <stop offset="1" stop-color="#22143b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#45e6cf"/>
+      <stop offset="1" stop-color="#b45cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="422" y="86" width="356" height="588" rx="54" fill="#080a12" stroke="#2a3041" stroke-width="5"/>
+  <rect x="462" y="144" width="276" height="454" rx="28" fill="#10131f"/>
+  <rect x="544" y="112" width="112" height="14" rx="7" fill="#2a3041"/>
+  <circle cx="600" cy="630" r="18" fill="#171b2a" stroke="#2a3041" stroke-width="3"/>
+  <rect x="496" y="186" width="208" height="104" rx="24" fill="url(#accent)" opacity="0.9"/>
+  <rect x="496" y="330" width="208" height="28" rx="14" fill="#f4f7fb" opacity="0.78"/>
+  <rect x="496" y="380" width="160" height="18" rx="9" fill="#a4adbd" opacity="0.48"/>
+  <rect x="496" y="420" width="188" height="18" rx="9" fill="#a4adbd" opacity="0.36"/>
+  <g fill="#171b2a" stroke="#2a3041" stroke-width="2">
+    <rect x="496" y="484" width="56" height="56" rx="18"/>
+    <rect x="572" y="484" width="56" height="56" rx="18"/>
+    <rect x="648" y="484" width="56" height="56" rx="18"/>
+  </g>
+  <circle cx="196" cy="186" r="142" fill="#45e6cf" opacity="0.08"/>
+  <circle cx="1010" cy="604" r="182" fill="#b45cff" opacity="0.12"/>
+</svg>

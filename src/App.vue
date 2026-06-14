@@ -22,8 +22,18 @@ export default {
 </script>
 
 <style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080a12;
+  color: #f4f7fb;
+}
+
 #app {
-  font-family: 'Poppins', sans-serif;
+  background: #080a12;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
