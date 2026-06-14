@@ -5,16 +5,19 @@
       <router-view />
     </v-main>
     <Footer />
+    <Analytics />
   </v-app>
 </template>
 
 <script>
+import { Analytics } from '@vercel/analytics/vue';
 import Navbar from './components/TheNavigation';
 import Footer from './components/TheFooter';
 
 export default {
   name: 'App',
   components: {
+    Analytics,
     Navbar,
     Footer,
   },
