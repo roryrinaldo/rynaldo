@@ -3,7 +3,7 @@
     <v-container class="hero-container">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Technology Architect & Full-Stack Engineer</p>
+          <p class="eyebrow">Solutions Architect & Full-Stack Engineer</p>
           <h1>Rory Rinaldo</h1>
           <p class="hero-description">Designing and building scalable digital systems across web platforms, AI applications, and data-driven solutions.</p>
 
