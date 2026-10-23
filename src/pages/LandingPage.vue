@@ -172,7 +172,7 @@ export default {
         {
           icon: 'mdi-code-tags',
           title: 'Application Development',
-          text: 'Technology Architect and Full-Stack Engineer based in Indonesia with experience building web, mobile, dashboard, and intelligent system solutions.',
+          text: 'Solutions Architect and Full-Stack Engineer based in Indonesia with experience building web, mobile, dashboard, and intelligent system solutions.',
         },
         {
           icon: 'mdi-brush',
