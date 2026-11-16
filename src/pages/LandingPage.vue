@@ -165,7 +165,7 @@ export default {
     return {
       stats: [
         { value: '5+', label: 'Years Experience' },
-        { value: '30+', label: 'Clients' },
+        { value: '20+', label: 'Clients' },
         { value: 'Apps', label: 'Full-Stack Delivery' },
       ],
       aboutItems: [
