@@ -1,0 +1,347 @@
+import type { Independent } from './model'
+
+const applications: Pick<
+  Independent,
+  | 'id'
+  | 'category'
+  | 'title'
+  | 'classification'
+  | 'overview'
+  | 'features'
+  | 'stack'
+  | 'featuredSummary'
+  | 'featured'
+  | 'design'
+  | 'repository'
+>[] = [
+  {
+    id: 'dessert-ordering-system',
+    category: 'independent',
+    design: 'Laravel handles checkout and passes payments to Midtrans.',
+    title: 'Dessert Ordering System',
+    classification: 'Full-Stack E-Commerce',
+    overview:
+      'Customers can browse desserts, pay online, and review past orders. Administrators manage products and images.',
+    features: [
+      'Product catalog',
+      'Cart and checkout workflow',
+      'Payment gateway integration',
+      'Order history',
+      'Admin dashboard',
+      'Product management',
+      'Multiple product images',
+    ],
+    stack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'Tailwind', 'Midtrans'],
+  },
+  {
+    id: 'rice-classification-ai',
+    category: 'independent',
+    design:
+      'The application runs the trained classifier on each uploaded image and returns its prediction to the browser.',
+    title: 'Rice Classification AI',
+    classification: 'AI / Machine Learning',
+    overview: 'Users can identify rice varieties from plant photos.',
+    features: [
+      'Image upload',
+      'Rice variety prediction',
+      'PWA-ready interface',
+      'Deep learning model deployment',
+    ],
+    stack: ['Python', 'Flask', 'PyTorch', 'EfficientNet', 'PWA', 'PHP'],
+  },
+  {
+    id: 'digital-library-system',
+    category: 'independent',
+    featured: 7,
+    design: 'Laravel manages access by role, and PDF.js renders ebooks in the browser.',
+    title: 'Digital Library System',
+    classification: 'Full-Stack Web System',
+    overview:
+      'Readers can borrow physical books and read ebooks. Library staff manage circulation and track usage.',
+    features: [
+      'Book catalog management',
+      'Physical book and ebook support',
+      'PDF ebook reader',
+      'Borrowing and return workflow',
+      'Role-based access control',
+      'Dashboard statistics',
+      'User management',
+    ],
+    stack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'Tailwind', 'PDF.js'],
+  },
+  {
+    id: 'smoking-detection-ios-app',
+    category: 'independent',
+    design: 'The app preprocesses each selected image before running the Core ML model locally.',
+    title: 'Smoking Detection iOS App',
+    classification: 'Mobile AI',
+    overview: 'The app detects whether a selected photo shows someone smoking.',
+    features: [
+      'Image picker workflow',
+      'On-device inference',
+      'Image preprocessing',
+      'Binary image classification',
+      'Result overlay',
+      'Core ML integration',
+    ],
+    stack: ['SwiftUI', 'Core ML', 'YOLO', 'iOS'],
+  },
+  {
+    id: 'mobile-pharmacy-app',
+    category: 'independent',
+    title: 'Mobile Pharmacy App',
+    classification: 'Mobile Application',
+    overview:
+      'The app supports separate customer and administrator access, medicine records, and image uploads.',
+    features: [
+      'Customer and admin access',
+      'Firebase authentication',
+      'Medicine data management',
+      'Profile management',
+      'Image upload',
+      'Cloud database integration',
+      'Admin dashboard concept',
+    ],
+    stack: ['Kotlin', 'Firebase Auth', 'Firestore', 'Firebase Storage'],
+  },
+  {
+    id: 'data-warehouse-dashboard',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/codeigniter_data_warehouse',
+    title: 'Data Warehouse Dashboard',
+    classification: 'Dashboard / Analytics',
+    overview: 'Charts and summary indicators turn structured warehouse data into reports.',
+    features: ['Charts', 'Reporting workflow', 'Summary indicators'],
+    stack: ['CodeIgniter', 'PHP', 'MySQL', 'JavaScript', 'Chart.js'],
+  },
+  {
+    id: 'business-intelligence-dashboard',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/project_business_intelligence',
+    title: 'Business Intelligence Dashboard',
+    classification: 'Dashboard / Analytics',
+    overview: 'The dashboard presents business reports alongside charts for decision-making.',
+    features: ['Business reporting', 'Data visualization'],
+    stack: ['PHP', 'MySQL', 'JavaScript', 'Chart.js'],
+  },
+  {
+    id: 'vehicle-rental-management-system',
+    category: 'independent',
+    title: 'Vehicle Rental Management System',
+    classification: 'Web Management System',
+    overview: 'Rental staff can check vehicle availability, manage bookings, and confirm payments.',
+    features: [
+      'Vehicle data management',
+      'Booking workflow',
+      'Payment confirmation',
+      'Transaction status',
+      'Activity logging',
+      'Admin management',
+    ],
+    stack: ['PHP', 'MySQL', 'Bootstrap'],
+  },
+  {
+    id: 'camera-rental-sales-system',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/php_camera_rental_application',
+    title: 'Camera Rental & Sales System',
+    classification: 'Web Management System',
+    overview:
+      'Staff can track camera rentals and sales, record transaction notes, and monitor booking status.',
+    features: [
+      'Product data management',
+      'Rental booking',
+      'Sales transaction',
+      'Status notification',
+      'Transaction notes',
+      'Admin workflow',
+    ],
+    stack: ['PHP', 'MySQL', 'Bootstrap'],
+  },
+  {
+    id: 'informational-mobile-app',
+    category: 'independent',
+    title: 'Informational Mobile App',
+    classification: 'Mobile Application',
+    overview:
+      'Users can browse news and tips, explore map locations, and follow a classification workflow.',
+    features: [
+      'News list',
+      'Tips content',
+      'Detail pages',
+      'Bottom navigation',
+      'Map markers',
+      'Cloud database content',
+      'Classification workflow',
+    ],
+    stack: ['Kotlin', 'Firebase Firestore', 'Google Maps API', 'Glide'],
+  },
+  {
+    id: 'social-information-app',
+    category: 'independent',
+    title: 'Social Information App',
+    classification: 'Mobile Application',
+    overview: 'Users can browse information cards and tap an item to see its details.',
+    features: ['Card-based UI', 'List navigation', 'Detail page navigation'],
+    stack: ['Android', 'Java / Kotlin', 'XML Layout', 'RecyclerView', 'CardView'],
+  },
+  {
+    id: 'user-management-administrative-system',
+    category: 'independent',
+    title: 'User Management / Administrative System',
+    classification: 'Web System',
+    overview:
+      'Administrators can edit profiles and validate email addresses without requiring a password change.',
+    features: [
+      'User management',
+      'Edit user workflow',
+      'Email validation',
+      'Optional password update',
+      'Admin interface',
+    ],
+    stack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'Bootstrap'],
+  },
+  {
+    id: 'online-shop-mobile-app',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/online_shop_android_java',
+    title: 'Online Shop Mobile App',
+    classification: 'Mobile Application',
+    overview:
+      'Customers can browse products while administrators manage listings and images on Android.',
+    features: [
+      'Sign-in and registration',
+      'Admin and customer roles',
+      'Product list',
+      'Product management',
+      'Image handling',
+      'Local database',
+    ],
+    stack: ['Android Java', 'SQLite', 'Picasso'],
+  },
+  {
+    id: 'academic-information-system',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/sistem_informasi_akademik_sdn',
+    title: 'Academic Information System',
+    classification: 'Web Information System',
+    overview:
+      'School staff can manage student and teacher records, track attendance, and enter grades by subject.',
+    features: [
+      'Student and teacher records',
+      'Subject management',
+      'Grade records',
+      'Attendance records',
+      'Admin dashboard',
+    ],
+    stack: ['PHP', 'MySQL', 'Bootstrap'],
+  },
+  {
+    id: 'guest-book-management-system',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/guest_book_pbs',
+    title: 'Guest Book Management System',
+    classification: 'Web Information System',
+    overview:
+      'Visitors check in online, and administrators can review entries and prepare reports.',
+    features: [
+      'Visitor records',
+      'Guest check-in',
+      'Admin management',
+      'Data listing',
+      'Reporting workflow',
+    ],
+    stack: ['Laravel', 'PHP', 'MySQL', 'Bootstrap'],
+  },
+  {
+    id: 'travel-guide-mobile-app',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/travel_app_android_java',
+    title: 'Travel Guide Mobile App',
+    classification: 'Mobile Application',
+    overview: 'Travelers can explore destinations, leave comments, and rate places.',
+    features: [
+      'Destination list',
+      'Destination detail page',
+      'Comments',
+      'Ratings',
+      'Local database',
+    ],
+    stack: ['Android Java', 'SQLite'],
+  },
+  {
+    id: 'hotel-mobile-app',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/app_hotel_android_kotlin',
+    title: 'Hotel Mobile App',
+    classification: 'Mobile Application',
+    overview:
+      'An Android prototype explores how guests could view hotel information and make a booking.',
+    features: ['Hotel-themed interface', 'Mobile information flow', 'Booking workflow concept'],
+    stack: ['Android Kotlin'],
+  },
+  {
+    id: 'public-service-mobile-app',
+    category: 'independent',
+    repository: 'https://github.com/roryrinaldo/bansos_app',
+    title: 'Public Service Mobile App',
+    classification: 'Mobile Application',
+    overview:
+      'This Android concept explores how mobile forms could support social assistance services.',
+    features: [
+      'Public service workflow',
+      'User data management',
+      'Mobile form interaction',
+      'Local data concept',
+    ],
+    stack: ['Android Java'],
+  },
+  {
+    id: 'weather-application',
+    category: 'other',
+    repository: 'https://github.com/roryrinaldo/weather_app',
+    title: 'Weather Application',
+    classification: 'Front-End / API Integration',
+    overview: 'The browser displays weather data retrieved from an API.',
+    features: [
+      'Weather data display',
+      'API integration',
+      'JavaScript module structure',
+      'Webpack setup',
+    ],
+    stack: ['JavaScript', 'ES6', 'Webpack'],
+  },
+  {
+    id: 'php-starter-template',
+    category: 'other',
+    repository: 'https://github.com/roryrinaldo/template_project_php',
+    title: 'PHP Starter Template',
+    classification: 'Starter Template',
+    overview: 'A reusable starting point for PHP applications with MySQL.',
+    features: ['Reusable PHP structure', 'Basic project setup', 'Database-ready template'],
+    stack: ['PHP', 'MySQL'],
+  },
+  {
+    id: 'portfolio-website',
+    category: 'other',
+    repository: 'https://github.com/roryrinaldo/rynaldo',
+    title: 'Portfolio Website',
+    classification: 'Personal Website',
+    overview: 'Visitors can explore my work, review my experience, and get in touch.',
+    features: [
+      'Personal branding',
+      'Project showcase',
+      'Experience section',
+      'Tech stack section',
+      'Responsive layout',
+    ],
+    stack: ['Vue', 'JavaScript', 'CSS'],
+  },
+]
+
+export const independent: Independent[] = applications.map((item) => ({
+  ...item,
+  slug: item.id,
+  engagement: item.category === 'independent' ? 'Freelance Development' : 'Independent Development',
+  visibility: 'public',
+}))

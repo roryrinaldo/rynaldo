@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/projects/project-plus",
+      "destination": "/projects/project-management-system",
+      "permanent": true
+    }
+  ],
+  "buildCommand": "npm run generate",
+  "outputDirectory": ".output/public"
+}

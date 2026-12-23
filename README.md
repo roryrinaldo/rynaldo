@@ -1,75 +1,18 @@
-# Rory Rinaldo Portfolio
+# Rory Rinaldo portfolio
 
-Panduan singkat untuk install dan menjalankan project portfolio ini di local environment.
+The static Nuxt portfolio includes a homepage, a filterable catalog, and 41 project detail pages. Use Node.js 24.15+ on the 24.x line or Node.js 26+ and npm. Run these commands from the repository root.
 
-## Requirements
-
-Pastikan sudah terinstall:
-
-- Node.js
-- npm
-
-## Install Project
-
-Clone atau copy project ini ke local directory, lalu masuk ke folder project:
-
-```bash
-cd rynaldo
+```sh
+npm ci
+npm run dev
 ```
 
-Install semua dependency:
+Open the local URL printed by Nuxt. Edit the profile in [portfolio.ts](app/content/portfolio.ts) and published work in [the catalog](app/content/projects/index.ts).
 
-```bash
-npm install
-```
+| Command | Result |
+| --- | --- |
+| `npm run typecheck` | Check Vue and TypeScript |
+| `npm run build` | Build the Nuxt production application |
+| `npm run generate` | Prerender the static site into `.output/public` |
 
-## Run Development Server
-
-Jalankan project untuk development:
-
-```bash
-npm run serve
-```
-
-Setelah server aktif, buka URL local yang muncul di terminal, biasanya:
-
-```text
-http://localhost:8080
-```
-
-## Build Production
-
-Build project untuk production:
-
-```bash
-npm run build
-```
-
-Hasil build akan dibuat di folder:
-
-```text
-dist
-```
-
-## Lint
-
-Jalankan lint untuk mengecek format dan masalah kode:
-
-```bash
-npm run lint
-```
-
-## Troubleshooting
-
-Jika muncul error cache seperti `EPERM` pada Windows, hentikan dev server terlebih dahulu, lalu hapus cache build:
-
-```bash
-rmdir /s /q node_modules\.cache
-```
-
-Setelah itu jalankan ulang:
-
-```bash
-npm run serve
-```
-
+The two build commands share an output directory. Run generation last for static hosting. See the [project overview](docs/overview.md), [design system](docs/design-system.md), [technical architecture](docs/architecture.md), and [migration plan](docs/migration.md).
